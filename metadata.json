@@ -1,0 +1,6 @@
+{
+  "name": "Meridian CRM",
+  "description": "Enterprise role-based CRM system supporting 9 user roles and 29 end-to-end journeys across Sales, Marketing, Customer Support, Account Management, Administration, Finance, and Executive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
